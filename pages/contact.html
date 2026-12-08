@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | WallCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/products.js" defer></script>
+    <script src="../js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        A little beauty for your walls
+        <span>·</span>
+        Delivery available across Nepal
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="logo" href="../index.html">
+                wall<span>craft</span>
+                <small>WALLPAPER & CANVAS ART</small>
+            </a>
+
+            <button class="menu-toggle"
+                aria-label="Open menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="shop.html">Shop all</a>
+                <a href="shop.html?category=wallpaper">Wallpapers</a>
+                <a href="shop.html?category=single-canvas">Single canvas</a>
+                <a href="shop.html?category=five-panel">5-panel canvas</a>
+                <a class="active" href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="icon-link" href="wishlist.html">
+                    ♡ <span class="count" id="wishlist-count">0</span>
+                </a>
+
+                <a class="icon-link" href="cart.html">
+                    Bag <span class="count" id="cart-count">0</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="page-wrap">
+
+        <div class="page-intro">
+
+            <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+
+            <h1>Let's talk <em>wall décor.</em></h1>
+
+            <p>
+                Questions about a design or need a little help?
+                Send us a message.
+            </p>
+
+        </div>
+
+        <div class="contact-layout">
+
+            <div class="contact-info">
+
+                <h2>Get in touch</h2>
+
+                <p>
+                    We are happy to help you find the right
+                    design for your space.
+                </p>
+
+                <div class="contact-detail">
+                    <b>Email</b>
+                    <span>hello@wallcraft.example</span>
+                </div>
+
+                <div class="contact-detail">
+                    <b>Location</b>
+                    <span>Kathmandu, Nepal</span>
+                </div>
+
+                <div class="contact-detail">
+                    <b>Opening hours</b>
+                    <span>Sunday – Friday, 10 AM – 6 PM</span>
+                </div>
+
+            </div>
+
+            <form id="contact-form" class="contact-form">
+
+                <label>
+                    Your name
+
+                    <input
+                        type="text"
+                        id="contact-name"
+                        required
+                        placeholder="Enter your name"
+                    >
+                </label>
+
+                <label>
+                    Email address
+
+                    <input
+                        type="email"
+                        id="contact-email"
+                        required
+                        placeholder="you@example.com"
+                    >
+                </label>
+
+                <label>
+                    Subject
+
+                    <input
+                        type="text"
+                        id="contact-subject"
+                        required
+                        placeholder="How can we help?"
+                    >
+                </label>
+
+                <label>
+                    Message
+
+                    <textarea
+                        id="contact-message"
+                        rows="5"
+                        required
+                        placeholder="Write your message..."
+                    ></textarea>
+                </label>
+
+                <button class="btn btn-dark" type="submit">
+                    Send message →
+                </button>
+
+                <p
+                    class="form-message"
+                    id="contact-feedback"
+                    aria-live="polite">
+                </p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">
+            <span>© 2026 WallCraft. Student demonstration website.</span>
+            <a href="shop.html">Shop collection</a>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Bag | WallCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/products.js" defer></script>
+    <script src="../js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        A little beauty for your walls
+        <span>·</span>
+        Delivery available across Nepal
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="logo" href="../index.html">
+                wall<span>craft</span>
+                <small>WALLPAPER & CANVAS ART</small>
+            </a>
+
+            <button class="menu-toggle"
+                aria-label="Open menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="shop.html">Shop all</a>
+                <a href="shop.html?category=wallpaper">Wallpapers</a>
+                <a href="shop.html?category=single-canvas">Single canvas</a>
+                <a href="shop.html?category=five-panel">5-panel canvas</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="icon-link" href="wishlist.html">
+                    ♡ <span class="count" id="wishlist-count">0</span>
+                </a>
+
+                <a class="icon-link active" href="cart.html">
+                    Bag <span class="count" id="cart-count">0</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="page-wrap">
+
+        <div class="page-intro compact-intro">
+            <p class="eyebrow">YOUR SELECTION</p>
+            <h1>Shopping <em>bag.</em></h1>
+        </div>
+
+        <div id="cart-content">
+            <!-- Cart products are displayed by app.js -->
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">
+            <span>© 2026 WallCraft. Student demonstration website.</span>
+            <a href="shop.html">Continue shopping</a>
+        </div>
+    </footer>
+
+</body>
+</html>

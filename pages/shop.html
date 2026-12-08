@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | WallCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/products.js" defer></script>
+    <script src="../js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        A little beauty for your walls
+        <span>·</span>
+        Delivery available across Nepal
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="logo" href="../index.html">
+                wall<span>craft</span>
+                <small>WALLPAPER & CANVAS ART</small>
+            </a>
+
+            <button class="menu-toggle"
+                aria-label="Open menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a class="active" href="shop.html">Shop all</a>
+                <a href="shop.html?category=wallpaper">Wallpapers</a>
+                <a href="shop.html?category=single-canvas">Single canvas</a>
+                <a href="shop.html?category=five-panel">5-panel canvas</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="icon-link" href="wishlist.html">
+                    ♡ <span class="count" id="wishlist-count">0</span>
+                </a>
+
+                <a class="icon-link" href="cart.html">
+                    Bag <span class="count" id="cart-count">0</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="page-wrap">
+
+        <div class="page-intro">
+            <p class="eyebrow">THE WALLCRAFT COLLECTION</p>
+
+            <h1>Find your <em>favourite.</em></h1>
+
+            <p>Beautiful walls begin with the right piece.</p>
+        </div>
+
+        <div class="shop-toolbar">
+
+            <div class="shop-filters">
+
+                <label class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="product-search"
+                        placeholder="Search designs..."
+                    >
+                </label>
+
+                <select id="category-filter" aria-label="Filter category">
+                    <option value="all">All categories</option>
+                    <option value="wallpaper">Wallpapers</option>
+                    <option value="single-canvas">Single canvas</option>
+                    <option value="five-panel">5-panel canvas</option>
+                </select>
+
+                <select id="sort-filter" aria-label="Sort products">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: low to high</option>
+                    <option value="price-high">Price: high to low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+
+            </div>
+
+            <p class="muted" id="product-result-count"></p>
+
+        </div>
+
+        <div class="product-grid shop-product-grid" id="shop-products">
+        </div>
+
+        <div class="empty-state hidden" id="no-products">
+
+            <h3>No designs found</h3>
+
+            <p>Try another search or category.</p>
+
+            <button class="btn btn-outline" id="clear-filters">
+                Clear filters
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">
+            <span>© 2026 WallCraft. Student demonstration website.</span>
+            <a href="contact.html">Contact us</a>
+        </div>
+    </footer>
+
+</body>
+</html>
